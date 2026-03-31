@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 16px;
+    font-family: Tahoma, Arial, Verdana, sans-serif;
+    font-size: 14px;
+    color: #333;
+    background: #f4f4f4;
+}
+.wrap {
+    max-width: 760px;
+    margin: 0 auto;
+}
+h1 {
+    font-size: 1.2em;
+    margin: 0 0 8px 0;
+}
+.sub {
+    margin: 12px 0 6px 0;
+    font-weight: bold;
+}
+.msg {
+    border: 1px solid #ccc;
+    padding: 8px;
+    background: #fff;
+}
+table.box {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #ccc;
+    margin-bottom: 16px;
+}
+table.box th,
+table.box td {
+    border: 1px solid #ccc;
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+}
+button {
+    border-radius: 0;
+    border: 1px solid #999;
+    background: #e8e8e8;
+    color: #333;
+    padding: 4px 10px;
+    font-size: 14px;
+    font-family: Tahoma, Arial, Verdana, sans-serif;
+    cursor: pointer;
+}
+button:hover {
+    background: #ddd;
+}
+input[type="text"],
+input[type="password"],
+input[type="number"] {
+    border: 1px solid #999;
+    padding: 4px;
+    font-size: 14px;
+    font-family: Tahoma, Arial, Verdana, sans-serif;
+}
+input.num {
+    width: 6em;
+}
+a {
+    color: #333;
+}
